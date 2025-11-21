@@ -1,0 +1,16 @@
+{
+    "name": "reportes/crud",
+    "description": "CRUD con MVC, Traits y generación de PDF",
+    "require": {
+        "php": ">=7.4",
+        "tecnickcom/tcpdf": "^6.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        },
+        "files": [
+            "app/Controllers/ProductoController.php"
+        ]
+    }
+}
